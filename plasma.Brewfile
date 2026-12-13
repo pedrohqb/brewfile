@@ -85,6 +85,7 @@ flatpak "info.bibletime.BibleTime"                                              
 
 # Gravação de Mídias
 flatpak "org.gnome.Brasero"                                                         # Brasero: grava CDs, DVDs e Blu-rays
+flatpak "org.kde.isoimagewriter"                                                    # ISO Image Writer: gravador de imagens de sistema em pendrives do KDE
 
 # Imagens e Fotografia
 flatpak "org.kde.digikam"                                                           # digiKam: organizador e gerenciador profissional de fotos

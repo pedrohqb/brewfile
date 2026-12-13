@@ -85,6 +85,7 @@ flatpak "info.bibletime.BibleTime"                                              
 
 # Gravação de Mídias
 flatpak "org.gnome.Brasero"                                                         # Brasero: grava CDs, DVDs e Blu-rays
+flatpak "io.gitlab.adhami3310.Impression"                                           # Impression: grava imagens de sistema em pendrives e cartões de memória
 
 # Imagens e Fotografia
 flatpak "org.gimp.GIMP"                                                             # GIMP: editor de imagens avançado (alternativa ao Adobe Photoshop)
