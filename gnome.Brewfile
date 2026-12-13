@@ -125,7 +125,6 @@ flatpak "com.mattjakeman.ExtensionManager"                                      
 flatpak "com.github.tchx84.Flatseal"                                                # Flatseal: ajusta as permissões dos aplicativos Flatpak
 flatpak "it.mijorus.gearlever"                                                      # Gear Lever: integra e gerencia AppImages no menu de aplicativos
 flatpak "io.missioncenter.MissionCenter"                                            # Mission Center: monitor de CPU, memória, disco, rede, GPU e processos
-flatpak "io.github.flattool.Warehouse"                                              # Warehouse: gerencia Flatpaks instalados, versões e dados residuais
 
 # Virtualização e Contêineres
 flatpak "com.usebottles.bottles"                                                    # Bottles: executa programas do Windows (.exe) via Wine
