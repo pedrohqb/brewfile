@@ -124,6 +124,7 @@ flatpak "io.github.pedrohqb.Tessera.Signer.CertisignWebSigner", remote: "flatpar
 flatpak "com.mattjakeman.ExtensionManager"                                          # Extension Manager: instala e gerencia extensões do GNOME Shell
 flatpak "com.github.tchx84.Flatseal"                                                # Flatseal: ajusta as permissões dos aplicativos Flatpak
 flatpak "it.mijorus.gearlever"                                                      # Gear Lever: integra e gerencia AppImages no menu de aplicativos
+flatpak "io.github.flattool.Ignition"                                               # Ignition: gerencia os aplicativos e comandos que abrem ao iniciar a sessão
 flatpak "io.missioncenter.MissionCenter"                                            # Mission Center: monitor de CPU, memória, disco, rede, GPU e processos
 
 # Virtualização e Contêineres
