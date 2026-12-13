@@ -10,7 +10,8 @@
 #   conforme https://brew.sh/                                                  #
 # - Todos os jogos são instalados via Flatpak, a partir do Flathub.            #
 # - Os jogos estão divididos por categoria e em ordem alfabética.              #
-# - O Bazzite já traz a Steam instalada; nele, comente a linha da Steam.       #
+# - O Bazzite e o Bluefin Gaming já trazem a Steam instalada, por isso a       #
+#   linha dela vem comentada. Nos demais sistemas, descomente-a.               #
 # - Exclua ou comente o que não for necessário.                                #
 # - Uso: brew bundle --file [caminho para jogos.Brewfile]                      #
 # - Documentação: https://docs.brew.sh/Brew-Bundle-and-Brewfile                #
@@ -23,7 +24,7 @@
 ################################################################################
 
 flatpak "com.heroicgameslauncher.hgl"      # Heroic Games Launcher: launcher para jogos da Epic Games, GOG e Amazon Prime Gaming
-flatpak "com.valvesoftware.Steam"          # Steam: loja e launcher de jogos da Valve
+# flatpak "com.valvesoftware.Steam"          # Steam: loja e launcher de jogos da Valve
 
 ################################################################################
 # JOGOS                                                                        #
