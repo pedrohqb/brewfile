@@ -86,6 +86,7 @@ cask "claude"                     # Claude: aplicativo oficial do Claude, assist
 cask "brave-browser"              # Brave: navegador focado em privacidade, com bloqueio de anúncios
 cask "firefox"                    # Firefox: navegador livre da Mozilla
 cask "onedrive"                   # OneDrive: cliente oficial de sincronização do Microsoft OneDrive
+cask "transmission"               # Transmission: cliente BitTorrent livre, leve e sem anúncios
 cask "windows-app"                # Windows App: cliente de área de trabalho remota (RDP) da Microsoft
 
 # Música e Rádio
