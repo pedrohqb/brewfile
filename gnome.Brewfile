@@ -11,8 +11,8 @@
 # - Os programas estão divididos em linha de comando e gráficos e, dentro      #
 #   de cada parte, por categoria e em ordem alfabética, sem distinção entre    #
 #   brew, cask e flatpak.                                                      #
-# - Antigravity, Claude, ChatGPT, PDFsam Basic, PJeOffice Pro, Tessera, seus   #
-#   drivers e seus assinadores web vêm do FlatPark                             #
+# - Antigravity, Claude, ChatGPT, OneDriveGUI, PDFsam Basic, PJeOffice Pro,    #
+#   Tessera, seus drivers e seus assinadores web vêm do FlatPark               #
 #   (https://flatpark.org/), não do Flathub. Como o brew bundle instala        #
 #   Flatpaks no sistema (--system), adicione antes o repositório do            #
 #   FlatPark em modo systemwide:                                               #
@@ -39,7 +39,6 @@ cask "claude-code"                                         # Claude Code: agente
 cask "codex"                                               # Codex: agente de IA da OpenAI que roda no terminal
 
 # Internet e Nuvem
-brew "onedrive-cli"                                        # OneDrive Client for Linux: sincroniza pastas com o Microsoft OneDrive (não oficial)
 brew "yt-dlp"                                              # yt-dlp: baixa vídeos e áudios do YouTube e de centenas de outros sites
 
 # PDF e OCR
@@ -100,6 +99,7 @@ flatpak "com.anthropic.ClaudeDesktop", remote: "flatpark"  # Claude: aplicativo 
 flatpak "com.brave.Browser"                                # Brave: navegador focado em privacidade, com bloqueio de anúncios
 flatpak "org.gnome.Connections"                            # Connections: cliente de área de trabalho remota (RDP e VNC) do GNOME
 flatpak "org.mozilla.firefox"                              # Firefox: navegador livre da Mozilla
+flatpak "io.github.bpozdena.OneDriveGUI", remote: "flatpark"  # OneDriveGUI: sincroniza pastas com o Microsoft OneDrive, com o OneDrive Client for Linux embutido (pacote comunitário do FlatPark)
 flatpak "org.qbittorrent.qBittorrent"                      # qBittorrent: cliente BitTorrent livre e sem anúncios
 
 # Música e Rádio
