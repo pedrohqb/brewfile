@@ -8,6 +8,9 @@
 # - Os programas estão divididos em linha de comando e gráficos e, dentro      #
 #   de cada parte, por categoria e em ordem alfabética, sem distinção entre    #
 #   brew e cask.                                                               #
+# - O Ezra Bible App (estudo da Bíblia, alternativa ao BibleTime) e os         #
+#   programas jurídicos (PJeOffice Pro, drivers de token e assinadores web)    #
+#   não existem no Homebrew: instale-os pelos sites oficiais.                  #
 # - Exclua ou comente o que não for necessário.                                #
 # - Uso: brew bundle --file [caminho para macos.Brewfile]                      #
 # - Documentação: https://docs.brew.sh/Brew-Bundle-and-Brewfile                #
@@ -90,6 +93,7 @@ cask "transmission"               # Transmission: cliente BitTorrent livre, leve
 cask "windows-app"                # Windows App: cliente de área de trabalho remota (RDP) da Microsoft
 
 # Música e Rádio
+cask "radiola"                    # Radiola: rádio pela internet na barra de menus, com milhares de estações
 cask "spotify"                    # Spotify: streaming de músicas e podcasts
 
 # Segurança e Senhas
