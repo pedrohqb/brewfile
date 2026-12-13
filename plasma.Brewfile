@@ -11,7 +11,7 @@
 # - Os programas estão divididos em linha de comando e gráficos e, dentro      #
 #   de cada parte, por categoria e em ordem alfabética, sem distinção entre    #
 #   brew, cask e flatpak.                                                      #
-# - Antigravity, Claude, ChatGPT, OneDriveGUI, PDFsam Basic, PJeOffice Pro,    #
+# - Antigravity, ChatGPT, Claude, OneDriveGUI, PDFsam Basic, PJeOffice Pro,    #
 #   Tessera, seus drivers e seus assinadores web vêm do FlatPark               #
 #   (https://flatpark.org/), não do Flathub. O Bluefin já vem com o FlatPark   #
 #   habilitado. Nos demais sistemas, como o brew bundle instala Flatpaks no    #
@@ -111,13 +111,13 @@ flatpak "com.spotify.Client"                                                    
 flatpak "org.keepassxc.KeePassXC"                                                   # KeePassXC: gerenciador de senhas offline e de código aberto
 flatpak "br.jus.cnj.PJeOfficePro", remote: "flatpark"                               # PJeOffice Pro: assinador digital do CNJ para o PJe e outros sistemas judiciais (pacote comunitário do FlatPark)
 flatpak "io.github.pedrohqb.Tessera", remote: "flatpark"                            # Tessera: central de tokens e certificados digitais para os aplicativos em Flatpak, com o OpenSC embutido (FlatPark)
-flatpak "io.github.pedrohqb.Tessera.Driver.ePass2003", remote: "flatpark"           # Tessera, driver ePass2003: tokens Feitian ePass2003 (FlatPark; instale só o driver do seu token)
+flatpak "io.github.pedrohqb.Tessera.Driver.ePass2003", remote: "flatpark"           # Tessera, driver ePass2003: tokens Feitian ePass2003 formatados pelo programa da Feitian (FlatPark; instale só o driver do seu token)
 flatpak "io.github.pedrohqb.Tessera.Driver.SafeNet", remote: "flatpark"             # Tessera, driver SafeNet: tokens SafeNet eToken e cartões IDPrime (FlatPark; instale só o driver do seu token)
 flatpak "io.github.pedrohqb.Tessera.Driver.SafeSign", remote: "flatpark"            # Tessera, driver SafeSign: tokens GD Burti e outros StarSign (FlatPark; instale só o driver do seu token)
 flatpak "io.github.pedrohqb.Tessera.Driver.SerproID", remote: "flatpark"            # Tessera, driver SerproID: certificado em nuvem do Serpro (FlatPark; instale só o driver do seu token)
-flatpak "io.github.pedrohqb.Tessera.Signer.WebPKI", remote: "flatpark"              # Tessera, assinador Lacuna Web PKI para os navegadores em Flatpak (FlatPark; depois, o comando de cada navegador na janela do Tessera)
-flatpak "io.github.pedrohqb.Tessera.Signer.SoftplanWebSigner", remote: "flatpark"   # Tessera, assinador Softplan WebSigner (e-SAJ) para os navegadores em Flatpak (FlatPark)
-flatpak "io.github.pedrohqb.Tessera.Signer.CertisignWebSigner", remote: "flatpark"  # Tessera, assinador Certisign WebSigner para os navegadores em Flatpak (FlatPark)
+flatpak "io.github.pedrohqb.Tessera.Signer.WebPKI", remote: "flatpark"              # Tessera, assinador Web PKI: Lacuna Web PKI para os navegadores em Flatpak (FlatPark; depois, rode o comando de cada navegador mostrado no Tessera)
+flatpak "io.github.pedrohqb.Tessera.Signer.SoftplanWebSigner", remote: "flatpark"   # Tessera, assinador Softplan WebSigner: WebSigner da Softplan (e-SAJ) para os navegadores em Flatpak (FlatPark; depois, rode o comando de cada navegador mostrado no Tessera)
+flatpak "io.github.pedrohqb.Tessera.Signer.CertisignWebSigner", remote: "flatpark"  # Tessera, assinador Certisign WebSigner: WebSigner da Certisign para os navegadores em Flatpak (FlatPark; depois, rode o comando de cada navegador mostrado no Tessera)
 
 # Sistema e Manutenção
 flatpak "com.github.tchx84.Flatseal"                                                # Flatseal: ajusta as permissões dos aplicativos Flatpak

@@ -7,7 +7,7 @@
 # INFORMAÇÕES:                                                                 #
 # - Os programas estão divididos em linha de comando e gráficos e, dentro      #
 #   de cada parte, por categoria e em ordem alfabética, sem distinção entre    #
-#   brew, cask e flatpak.                                                      #
+#   brew e cask.                                                               #
 # - Exclua ou comente o que não for necessário.                                #
 # - Uso: brew bundle --file [caminho para macos.Brewfile]                      #
 # - Documentação: https://docs.brew.sh/Brew-Bundle-and-Brewfile                #
@@ -68,7 +68,7 @@ cask "joplin"                     # Joplin: notas e tarefas em Markdown, com sin
 cask "libreoffice"                # LibreOffice: suíte de escritório livre e completa (alternativa ao Microsoft Office)
 cask "libreoffice-language-pack"  # LibreOffice Language Pack: traduções da interface do LibreOffice, inclusive português
 cask "onlyoffice"                 # ONLYOFFICE: suíte de escritório com alta fidelidade aos formatos do Microsoft Office
-cask "pdfsam-basic"               # PDFsam Basic: junta, divide, gira e extrai páginas de PDFs
+cask "pdfsam-basic"               # PDFsam Basic: divide, junta, gira, mistura e extrai páginas de PDFs
 
 # Gravação de Mídias
 cask "balenaetcher"               # balenaEtcher: grava imagens de sistema em pendrives e cartões SD
