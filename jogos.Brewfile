@@ -38,6 +38,10 @@ flatpak "com.github.Matoking.protontricks"  # Protontricks: winetricks para os j
 flatpak "net.sourceforge.ExtremeTuxRacer"   # Extreme Tux Racer: corrida de trenó morro abaixo com o Tux
 flatpak "net.supertuxkart.SuperTuxKart"     # SuperTuxKart: corrida de kart em 3D, com o Tux e mascotes de software livre
 
+# Emulação
+flatpak "io.github.dosbox-staging"          # DOSBox Staging: emulador de PC com DOS, para jogos clássicos dos anos 1980 e 1990
+flatpak "org.libretro.RetroArch"            # RetroArch: reúne emuladores de vários consoles e computadores antigos numa só interface
+
 # Esporte
 flatpak "org.kde.kolf"                      # Kolf: minigolfe do KDE, com obstáculos, lagos e bancos de areia
 
