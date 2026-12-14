@@ -17,4 +17,4 @@ Lista de pacotes recomendados a serem instalados via Homebrew no Linux e no macO
 - `gnome.Brewfile`, com aplicativos recomendados para o Linux no ambiente desktop GNOME (Bazzite e Bluefin);
 - `plasma.Brewfile`, com aplicativos recomendados para o Linux no ambiente desktop KDE Plasma (Bazzite e Aurora);
 - `macos.Brewfile`, com aplicativos recomendados para o macOS; e
-- `jogos.Brewfile`, com jogos e launchers recomendados para o Linux, todos em Flatpak.
+- `jogos.Brewfile`, com jogos, launchers e ferramentas recomendados para o Linux, todos em Flatpak.
