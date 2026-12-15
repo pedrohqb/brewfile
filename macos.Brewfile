@@ -45,6 +45,7 @@ brew "graphicsmagick"             # GraphicsMagick: converte, redimensiona e edi
 brew "rdfind"                     # rdfind: localiza arquivos duplicados e pode removê-los ou trocá-los por links
 brew "ripgrep"                    # ripgrep: procura texto dentro de arquivos em pastas inteiras, bem mais rápido que o grep
 brew "sysbench"                   # sysbench: testa o desempenho de CPU, memória e disco pelo terminal
+brew "tree"                       # tree: mostra o conteúdo de pastas e subpastas em forma de árvore no terminal
 
 ################################################################################
 # PROGRAMAS GRÁFICOS                                                           #
